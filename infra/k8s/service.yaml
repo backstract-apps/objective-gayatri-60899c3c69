@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: objective-gayatri-60899c3c69-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: objective-gayatri-60899c3c69
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
